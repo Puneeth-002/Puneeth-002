@@ -4,84 +4,49 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- EDITABLE: Site Title & Description -->
-  <title>Puneeth s gowda | Video Editor &amp; Storyteller</title>
-  <meta name="description" content="Cinematic portfolio of Puneeth s gowda, freelance video editor focusing on social videos, short-form reels, vlogs, and event edits.">
+  <title>Puneeth s gowda | Video Editor &amp; 3D Visual Storyteller</title>
+  <meta name="description" content="Interactive 3D cosmic portfolio of Puneeth s gowda, freelance video editor crafting visual rhythm, short-form reels, vlogs, and cinematic event edits.">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- ======================================================================
-       CINEMATIC 2.39:1 LETTERBOX BARS & ANAMORPHIC TELEMETRY
+       FULL-SCREEN INTERACTIVE 3D PARTICLE ROCKET & STARFIELD CANVAS
        ====================================================================== -->
-  <div class="cinema-letterbox-top" aria-hidden="true">
-    <div class="letterbox-inner">
-      <span class="aspect-telemetry">ASPECT // 2.39:1 CINEMASCOPE</span>
-      <span class="anamorphic-lut-tag">ARRI LogC3 // KODAK 2383 PRINT</span>
-      <span class="fps-tag">MASTER // 24.000 FPS</span>
-    </div>
-  </div>
+  <canvas id="particleRocketCanvas" class="particle-canvas" aria-hidden="true"></canvas>
 
-  <!-- ======================================================================
-       PERSISTENT EDITING PLAYHEAD (TIMELINE SCRUBBER)
-       Tracks page scroll position like a video timeline playhead
-       ====================================================================== -->
+  <!-- Subtle Cosmic Scroll Progress Bar -->
   <div class="timeline-scrubber" aria-hidden="true">
-    <div class="timeline-playhead-progress" id="playheadProgress">
-      <div class="timeline-playhead-marker"></div>
-    </div>
+    <div class="timeline-playhead-progress" id="playheadProgress"></div>
   </div>
 
   <!-- ======================================================================
-       SITE HEADER / NAVIGATION SLATE
+       SITE HEADER — MINIMAL COSMIC NAVIGATION (MATCHING REFERENCE)
        ====================================================================== -->
   <header class="site-header" id="siteHeader">
     <div class="container nav-container">
-      
-      <!-- Brand Slate -->
+
+      <!-- Brand Mark -->
       <a href="#hero" class="brand-slate" aria-label="Puneeth s gowda Home">
-        <div class="brand-reel-icon" aria-hidden="true">
-          <!-- Film Roll Center SVG -->
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <circle cx="12" cy="12" r="3"></circle>
-            <line x1="12" y1="2" x2="12" y2="5"></line>
-            <line x1="12" y1="19" x2="12" y2="22"></line>
-            <line x1="2" y1="12" x2="5" y2="12"></line>
-            <line x1="19" y1="12" x2="22" y2="12"></line>
-          </svg>
-        </div>
-        <div class="brand-details">
-          <!-- EDITABLE: Your Name & Title -->
-          <span class="brand-name">Puneeth s gowda</span>
-          <span class="brand-role-meta">
-            <span>Video Editor</span>
-            <span aria-hidden="true">•</span>
-            <span class="live-timecode" title="Timeline Timecode">00:00:00:00</span>
-          </span>
-        </div>
+        <span class="brand-wordmark">PUNEETH</span>
+        <span class="brand-subtag">VIDEO EDITOR</span>
       </a>
 
-      <!-- Desktop Nav -->
-      <nav aria-label="Main Navigation">
-        <ul class="nav-links">
-          <li><a href="#hero" class="nav-link">Home</a></li>
-          <li><a href="#selected-work" class="nav-link">Selected Work</a></li>
-          <li><a href="#what-i-edit" class="nav-link">What I Edit</a></li>
-          <li><a href="#first-collaborations" class="nav-link">First Collaborations</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
+      <!-- Minimal Right Navigation (Matching Reference Style: Let's talk, Work, Services, About + Menu) -->
+      <div class="nav-right-group">
+        <nav aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="#contact" class="nav-link nav-link-highlight">Let's talk</a></li>
+            <li><a href="#selected-work" class="nav-link">Work</a></li>
+            <li><a href="#what-i-edit" class="nav-link">Services</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+          </ul>
+        </nav>
 
-      <!-- Nav Actions -->
-      <div class="nav-right-actions">
-        <button type="button" class="btn btn-swarm btn-sm" id="navSwarmBtn" title="Rebuild page live with post-production team (Alt+Shift+S)">
-          <span class="cinema-rec-dot"></span>
-          <span>Rebuild Timeline</span>
-          <span class="shortcut-pill">Alt+Shift+S</span>
-        </button>
-        <a href="#contact" class="btn btn-secondary btn-sm">Start Project</a>
         <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
           <span></span>
           <span></span>
@@ -90,210 +55,143 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
-    <nav class="mobile-nav" id="mobileNav" aria-hidden="true" aria-label="Mobile Navigation">
+    <!-- Full-Width Slide Menu Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true" aria-label="Menu Navigation">
       <a href="#hero" class="mobile-nav-link">
-        <span>Home</span>
-        <span class="mobile-track-num">01</span>
+        <span>01 // Home &amp; 3D Stage</span>
+        <span class="mobile-arrow">→</span>
       </a>
       <a href="#selected-work" class="mobile-nav-link">
-        <span>Selected Work</span>
-        <span class="mobile-track-num">02</span>
+        <span>02 // Selected Work</span>
+        <span class="mobile-arrow">→</span>
       </a>
       <a href="#what-i-edit" class="mobile-nav-link">
-        <span>What I Edit</span>
-        <span class="mobile-track-num">03</span>
+        <span>03 // What I Edit</span>
+        <span class="mobile-arrow">→</span>
       </a>
       <a href="#first-collaborations" class="mobile-nav-link">
-        <span>First Collaborations</span>
-        <span class="mobile-track-num">04</span>
+        <span>04 // First Collaborations</span>
+        <span class="mobile-arrow">→</span>
       </a>
       <a href="#about" class="mobile-nav-link">
-        <span>About</span>
-        <span class="mobile-track-num">05</span>
+        <span>05 // About &amp; Gear</span>
+        <span class="mobile-arrow">→</span>
       </a>
       <a href="#contact" class="mobile-nav-link">
-        <span>Contact</span>
-        <span class="mobile-track-num">06</span>
+        <span>06 // Let's Talk</span>
+        <span class="mobile-arrow">→</span>
       </a>
-      <button type="button" class="mobile-nav-link mobile-swarm-btn" id="mobileSwarmBtn">
-        <span>Rebuild Timeline</span>
-        <span class="mobile-shortcut-badge">[ Alt+Shift+S ]</span>
-      </button>
     </nav>
   </header>
 
   <main>
     <!-- ======================================================================
-         1. HERO SECTION — PAUSED FILM FRAME
+         1. HERO SECTION — REFERENCE-INSPIRED STACKED TYPOGRAPHY + 3D ROCKET
          ====================================================================== -->
     <section class="section hero-section" id="hero">
-      <div class="container">
-        <div class="hero-grid">
-          
-          <!-- Hero Narrative & Titles -->
-          <div class="hero-story">
-            <!-- Production Slate Pill -->
-            <div class="slate-pill">
-              <span class="rec-indicator">
-                <span class="rec-dot" aria-hidden="true"></span>
-                REC
-              </span>
-              <span>REEL 01 // PROD 2026</span>
-              <span style="color: var(--text-dim);">|</span>
-              <span class="live-timecode">00:00:00:00</span>
-            </div>
+      <div class="container hero-container">
+        <div class="hero-content">
 
-            <!-- Movie Title Styled Header -->
-            <div class="hero-title-group">
-              <span class="hero-director-name">Puneeth s gowda</span>
-              <h1 class="hero-movie-title">
-                Video Editor crafting <span class="title-accent">visual rhythm</span> &amp; intention.
+          <!-- Reference-Inspired Stacked Headline: Outlined Top Word + Orbit Dot + Solid Bold Stack -->
+          <div class="hero-headline-wrap">
+            <div class="hero-top-row">
+              <h1 class="hero-display-stack" aria-label="Craft Your Story">
+                <span class="stack-line-outline">
+                  CRAFT
+                  <button type="button" class="orbit-boost-dot" id="heroOrbitBoostBtn" title="Trigger Rocket Warp Boost" aria-label="Trigger Rocket Warp Boost">
+                    <span class="orbit-dot-core"></span>
+                  </button>
+                </span>
+                <span class="stack-line-solid">YOUR</span>
+                <span class="stack-line-solid">STORY</span>
               </h1>
             </div>
-
-            <!-- Personal Tagline -->
-            <p class="hero-tagline">
-              “You bring the footage. Let’s find the story in it.”
-            </p>
-
-            <!-- Concise, Honest Introduction (Not claiming expert status) -->
-            <p class="hero-bio-concise">
-              I shape raw clips into engaging, focused videos with thoughtful cut timing, clean dialogue, and balanced audio. I’m actively building my craft and welcome collaborative entry-level projects, short-form reels, vlogs, and event edits.
-            </p>
-
-            <!-- Hero Action Buttons -->
-            <div class="hero-cta-group">
-              <a href="#selected-work" class="btn btn-primary btn-cinema-main">
-                <span class="btn-reel-bullet" aria-hidden="true">●</span>
-                <span>Watch Selected Work</span>
-              </a>
-              <button type="button" class="btn btn-swarm-hero" id="heroSwarmBtn" title="Rebuild page live with post-production team (Alt+Shift+S)">
-                <span class="cinema-rec-dot" aria-hidden="true"></span>
-                <span>Rebuild Timeline</span>
-                <span class="hero-shortcut-badge">Alt+Shift+S</span>
-              </button>
-              <a href="#first-collaborations" class="btn btn-secondary">
-                Introductory Offer
-              </a>
-            </div>
-
-            <!-- Scroll To Explore Cue (Minimalist Cinematic Scrubber Line) -->
-            <a href="#selected-work" class="cinema-scroll-cue" id="heroScrollCue" aria-label="Scroll to explore selected work">
-              <span class="scroll-film-line" aria-hidden="true"></span>
-              <span class="scroll-cue-text">SCROLL // SEQUENCE 01</span>
-            </a>
           </div>
 
-          <!-- Hero Portrait — Paused Film Monitor Frame -->
-          <!-- EDITABLE: Your portrait image is located at assets/portrait.jpg -->
-          <div class="hero-portrait-stage">
-            <div class="film-monitor-frame"
-                 data-video-trigger
-                 data-id="hero-reel"
-                 data-title="Featured Showreel • Highlights"
-                 data-category-label="Showreel"
-                 data-notes="Pacing, musical beat-matching, B-roll timing, and subtitle rhythm."
-                 data-video-url="">
-              
-              <!-- 4 Corner Camera Crop Marks -->
-              <span class="film-corner-mark top-left" aria-hidden="true"></span>
-              <span class="film-corner-mark top-right" aria-hidden="true"></span>
-              <span class="film-corner-mark bottom-left" aria-hidden="true"></span>
-              <span class="film-corner-mark bottom-right" aria-hidden="true"></span>
+          <!-- Editorial Copy with Bold Key Highlights (Matching Reference Rhythm) -->
+          <p class="hero-statement">
+            I shape <strong>raw footage</strong> at the intersection between <strong>rhythm</strong> and <strong>storytelling</strong>, helping creators and brands <strong>captivate audiences</strong>, today.
+          </p>
 
-              <!-- Monitor Top Telemetry -->
-              <div class="monitor-top-telemetry">
-                <span class="status-active">ARRI LF // 24.000 FPS</span>
-                <span>2.39:1 CINEMASCOPE</span>
-                <span>EI 800 // 5600K</span>
-              </div>
-
-              <!-- Portrait Photo Media Wrap -->
-              <div class="portrait-media-wrap">
-                <!-- User's actual portrait photo -->
-                <img src="assets/portrait.jpg" 
-                     id="heroPortraitImg"
-                     alt="Editorial portrait of video editor Puneeth s gowda" 
-                     class="portrait-photo"
-                     width="480" 
-                     height="600">
-                
-                <!-- Cinematic Vignette & Badge Overlay -->
-                <div class="portrait-overlay-cinematic">
-                  <div class="portrait-frame-badge">
-                    <span class="frame-role-tag">EDITOR</span>
-                    <span class="frame-name-tag">Puneeth s gowda</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Monitor Bottom Telemetry -->
-              <div class="monitor-bottom-telemetry">
-                <span>SHUTTER 180.0°</span>
-                <span style="color: var(--accent);">● PAUSED MONITOR FEED</span>
-                <span>LOGC3 // REC.709</span>
-              </div>
-
-            </div>
+          <!-- Clean Hero Action Controls -->
+          <div class="hero-cta-group">
+            <a href="#selected-work" class="btn btn-primary">
+              <span>Explore Work</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <button type="button" class="btn btn-secondary" id="heroBoostBtn">
+              <span class="boost-spark" aria-hidden="true">✦</span>
+              <span>Ignite Boost</span>
+            </button>
+            <a href="#contact" class="btn btn-ghost">Let's talk</a>
           </div>
 
         </div>
+
+        <!-- Invisible Clickable Hit-Zone over the 3D Particle Rocket on Desktop -->
+        <div class="hero-rocket-stage" id="rocketClickZone" role="button" tabindex="0" aria-label="Interactive 3D particle rocket. Click to ignite warp boost.">
+          <span class="rocket-interactive-hint">Move cursor to orbit • Click to boost</span>
+        </div>
       </div>
+
+      <!-- Bottom-Left Circular 3D Control Widget (Inspired by Bottom-Left Badge in Reference) -->
+      <div class="cosmic-hud-corner">
+        <button type="button" class="cosmic-hud-btn" id="cosmicHudToggle" aria-label="3D Scene Controls" aria-expanded="false" title="3D Scene Controls">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </button>
+
+        <div class="cosmic-hud-popover" id="cosmicHudPopover" aria-hidden="true">
+          <span class="hud-popover-title">3D Particle Stage</span>
+          <button type="button" class="hud-action-btn" id="hudBoostAction">✦ Warp Boost</button>
+          <button type="button" class="hud-action-btn" id="hudPauseAction">⏸ Pause Motion</button>
+          <button type="button" class="hud-action-btn" id="hudResetAction">↺ Reset Orbit</button>
+        </div>
+      </div>
+
+      <!-- Subtle Bottom-Right Scroll Cue -->
+      <a href="#selected-work" class="hero-scroll-indicator" id="heroScrollCue" aria-label="Scroll to selected work">
+        <span>SCROLL</span>
+        <span class="scroll-line-anim" aria-hidden="true"></span>
+      </a>
     </section>
 
     <!-- ======================================================================
-         2. SELECTED WORK — CINEMATIC CONTACT SHEET
+         2. SELECTED WORK — 3D INTERACTIVE CONTACT SHEET
          ====================================================================== -->
-    <section class="section section-alt" id="selected-work">
+    <section class="section section-cosmic-surface" id="selected-work">
       <div class="container">
-        
-        <!-- Journal Section Header -->
-        <div class="journal-header reveal-item">
-          <span class="journal-slug">Contact Sheet // Reel</span>
-          <h2 class="journal-title">Selected Edits &amp; Assemblies</h2>
-          <p class="journal-subtitle">
-            A contact sheet of edit categories demonstrating pacing, audio leveling, and visual rhythm. Click any card to preview.
+
+        <div class="section-header reveal-item">
+          <span class="section-slug">01 // Selected Work</span>
+          <h2 class="section-title">Selected Edits &amp; Assemblies</h2>
+          <p class="section-subtitle">
+            A curated contact sheet of editing styles demonstrating cut timing, audio leveling, and visual rhythm. Hover to preview or click to open the player.
           </p>
         </div>
 
-        <!-- Section Editing Playhead / Timeline Detail (Progresses as visitor scrolls selected work) -->
+        <!-- Live Scroll Timeline Readout -->
         <div class="work-timeline-panel reveal-item" id="workTimelinePanel" aria-hidden="true">
           <div class="work-timeline-header">
             <div class="work-timeline-tag">
               <span class="work-timeline-dot"></span>
-              <span class="work-timeline-name">TIMELINE // SEQUENCE 01 (SELECTED WORK)</span>
+              <span>TIMELINE // SEQUENCE 01</span>
             </div>
             <div class="work-timeline-readout">
-              <span class="readout-label">TC:</span>
+              <span class="readout-label">TC</span>
               <span class="readout-val" id="workPlayheadTimecode">00:00:00:00</span>
             </div>
           </div>
           <div class="work-timeline-track-wrap">
-            <div class="work-timeline-ticks">
-              <span class="tick-mark major" data-tc="00:00"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark major" data-tc="01:15"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark major" data-tc="02:30"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark major" data-tc="03:45"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark"></span>
-              <span class="tick-mark major" data-tc="05:00"></span>
-            </div>
             <div class="work-timeline-progress-bar" id="workTimelineProgressBar"></div>
-            <div class="work-playhead-needle" id="workPlayheadNeedle">
-              <div class="needle-flag"></div>
-              <div class="needle-stem"></div>
-            </div>
+            <div class="work-playhead-needle" id="workPlayheadNeedle"></div>
           </div>
         </div>
 
-        <!-- Contact Sheet Filter & Instruction Meta Bar -->
+        <!-- Category Filter Bar -->
         <div class="contact-sheet-meta reveal-item">
           <div class="contact-sheet-filter-group" role="tablist" aria-label="Filter contact sheet by category">
             <button class="sheet-filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All Cuts</button>
@@ -301,23 +199,14 @@
             <button class="sheet-filter-btn" type="button" data-filter="vlog" role="tab" aria-selected="false">Vlogs &amp; YouTube</button>
             <button class="sheet-filter-btn" type="button" data-filter="event" role="tab" aria-selected="false">Events &amp; Highlights</button>
           </div>
-
-          <div class="contact-sheet-instruction">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"></circle>
-              <line x1="12" y1="16" x2="12" y2="12"></line>
-              <line x1="12" y1="8" x2="12.01" y2="8"></line>
-            </svg>
-            <span>Update <code>data-video-url</code> in <code>index.html</code> to link your videos</span>
-          </div>
+          <span class="contact-sheet-hint">3D Tilt Cards • Click any frame to play</span>
         </div>
 
-        <!-- Contact Sheet Project Grid -->
+        <!-- 3D Tilt Project Grid -->
         <div class="contact-sheet-grid">
-          
-          <!-- Card 1: Short-Form Social Reel -->
-          <!-- EDITABLE: Replace data-video-url with your YouTube/Vimeo embed or MP4, and optional data-preview-video -->
-          <article class="project-card reveal-item" 
+
+          <!-- Card 1 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="social"
                    data-id="card-1"
                    data-title="[Placeholder] Dynamic Short-Form Hook &amp; Reel"
@@ -327,7 +216,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #01</span>
-              <span>FORMAT: 9:16 VERTICAL</span>
+              <span>9:16 VERTICAL</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-social.svg" alt="Social Reel Edit Thumbnail" loading="lazy">
@@ -335,7 +224,7 @@
               <span class="media-corner-cue">00:30</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -350,18 +239,14 @@
                 <span><strong>AUDIO:</strong> SFX swooshes, beat sync</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 01 / TAKE 03</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 01 / TAKE 03</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
 
-          <!-- Card 2: Travel & Rhythm Montage -->
-          <!-- EDITABLE: Replace data-video-url -->
-          <article class="project-card reveal-item" 
+          <!-- Card 2 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="vlog"
                    data-id="card-2"
                    data-title="[Placeholder] Travel &amp; Rhythm Montage"
@@ -371,7 +256,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #02</span>
-              <span>FORMAT: 16:9 WIDESCREEN</span>
+              <span>16:9 WIDESCREEN</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-travel.svg" alt="Travel Rhythm Montage Thumbnail" loading="lazy">
@@ -379,7 +264,7 @@
               <span class="media-corner-cue">01:15</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -394,18 +279,14 @@
                 <span><strong>AUDIO:</strong> Ambient soundscapes, riser drops</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 02 / TAKE 01</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 02 / TAKE 01</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
 
-          <!-- Card 3: Creator Vlog & Storytelling -->
-          <!-- EDITABLE: Replace data-video-url -->
-          <article class="project-card reveal-item" 
+          <!-- Card 3 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="vlog"
                    data-id="card-3"
                    data-title="[Placeholder] Creator Vlog &amp; Narrative Flow"
@@ -415,7 +296,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #03</span>
-              <span>FORMAT: 16:9 STANDARD</span>
+              <span>16:9 STANDARD</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-vlog.svg" alt="YouTube Vlog Edit Thumbnail" loading="lazy">
@@ -423,7 +304,7 @@
               <span class="media-corner-cue">04:15</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -438,18 +319,14 @@
                 <span><strong>AUDIO:</strong> Voice cleanup, music ducking</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 03 / TAKE 04</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 03 / TAKE 04</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
 
-          <!-- Card 4: Event & Celebration Recap -->
-          <!-- EDITABLE: Replace data-video-url -->
-          <article class="project-card reveal-item" 
+          <!-- Card 4 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="event"
                    data-id="card-4"
                    data-title="[Placeholder] Event Recap &amp; Highlight Montage"
@@ -459,7 +336,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #04</span>
-              <span>FORMAT: 16:9 WIDESCREEN</span>
+              <span>16:9 WIDESCREEN</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-event.svg" alt="Event Recap Thumbnail" loading="lazy">
@@ -467,7 +344,7 @@
               <span class="media-corner-cue">02:20</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -482,18 +359,14 @@
                 <span><strong>AUDIO:</strong> Crowd applause blend, soundtrack build</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 04 / TAKE 02</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 04 / TAKE 02</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
 
-          <!-- Card 5: Talking Head / Educational Clean-Up -->
-          <!-- EDITABLE: Replace data-video-url -->
-          <article class="project-card reveal-item" 
+          <!-- Card 5 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="vlog social"
                    data-id="card-5"
                    data-title="[Placeholder] Educational &amp; Interview Clean-Up"
@@ -503,7 +376,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #05</span>
-              <span>FORMAT: 16:9 STANDARD</span>
+              <span>16:9 STANDARD</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-talking-head.svg" alt="Talking Head Thumbnail" loading="lazy">
@@ -511,7 +384,7 @@
               <span class="media-corner-cue">05:40</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -526,18 +399,14 @@
                 <span><strong>AUDIO:</strong> De-reverb, noise reduction</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 05 / TAKE 01</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 05 / TAKE 01</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
 
-          <!-- Card 6: Promo Teaser -->
-          <!-- EDITABLE: Replace data-video-url -->
-          <article class="project-card reveal-item" 
+          <!-- Card 6 -->
+          <article class="project-card tilt-card reveal-item"
                    data-category="social event"
                    data-id="card-6"
                    data-title="[Placeholder] 15-Second Brand / Teaser Promo"
@@ -547,7 +416,7 @@
                    tabindex="0">
             <div class="card-sheet-header">
               <span class="card-frame-number">FRAME #06</span>
-              <span>FORMAT: 9:16 VERTICAL</span>
+              <span>9:16 VERTICAL</span>
             </div>
             <div class="card-media-stage" data-video-trigger>
               <img src="assets/placeholder-social.svg" alt="Social Promo Thumbnail" loading="lazy">
@@ -555,7 +424,7 @@
               <span class="media-corner-cue">00:15</span>
               <div class="card-play-overlay">
                 <div class="play-action-disc" aria-hidden="true">
-                  <span class="play-aperture-reticle"></span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
                 </div>
               </div>
             </div>
@@ -570,11 +439,8 @@
                 <span><strong>AUDIO:</strong> Impact hits, logo outro sting</span>
               </div>
               <div class="card-sheet-footer">
-                <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim);">CUT 06 / TAKE 05</span>
-                <button type="button" class="card-preview-link" data-video-trigger>
-                  <span>Preview Cut</span>
-                  <span class="preview-film-tag">[ 24 FPS ]</span>
-                </button>
+                <span class="take-tag">CUT 06 / TAKE 05</span>
+                <button type="button" class="card-preview-link" data-video-trigger>Preview Cut →</button>
               </div>
             </div>
           </article>
@@ -584,22 +450,21 @@
     </section>
 
     <!-- ======================================================================
-         3. WHAT I EDIT — CREATIVE SUITE & CATEGORIES
+         3. WHAT I EDIT — SERVICES & FORMATS
          ====================================================================== -->
     <section class="section" id="what-i-edit">
       <div class="container">
-        <div class="journal-header centered reveal-item">
-          <span class="journal-slug">Services // Scope</span>
-          <h2 class="journal-title">What I Edit</h2>
-          <p class="journal-subtitle">
-            Focused categories where I apply my editing process to help creators and businesses turn raw footage into clean, watchable stories.
+        <div class="section-header centered reveal-item">
+          <span class="section-slug">02 // Services</span>
+          <h2 class="section-title">What I Edit</h2>
+          <p class="section-subtitle">
+            Focused categories where I apply my editing craft to turn raw clips into clean, watchable stories.
           </p>
         </div>
 
         <div class="services-editorial-grid">
-          
-          <!-- Category 1: Short-Form Social Videos -->
-          <div class="service-journal-card reveal-item">
+
+          <div class="service-journal-card tilt-card reveal-item">
             <span class="service-number">01 // REELS &amp; SHORTS</span>
             <h3 class="service-journal-title">Short-Form Social Videos</h3>
             <p class="service-journal-desc">
@@ -612,8 +477,7 @@
             </ul>
           </div>
 
-          <!-- Category 2: Creator Clips & YouTube Content -->
-          <div class="service-journal-card reveal-item">
+          <div class="service-journal-card tilt-card reveal-item">
             <span class="service-number">02 // CREATOR CLIPS</span>
             <h3 class="service-journal-title">Creator Clips &amp; YouTube</h3>
             <p class="service-journal-desc">
@@ -626,8 +490,7 @@
             </ul>
           </div>
 
-          <!-- Category 3: Vlogs & Storytelling -->
-          <div class="service-journal-card reveal-item">
+          <div class="service-journal-card tilt-card reveal-item">
             <span class="service-number">03 // VLOGS &amp; TRAVEL</span>
             <h3 class="service-journal-title">Vlogs &amp; Storytelling</h3>
             <p class="service-journal-desc">
@@ -640,8 +503,7 @@
             </ul>
           </div>
 
-          <!-- Category 4: Event Highlights -->
-          <div class="service-journal-card reveal-item">
+          <div class="service-journal-card tilt-card reveal-item">
             <span class="service-number">04 // EVENTS &amp; RECAPS</span>
             <h3 class="service-journal-title">Event Highlights &amp; Promos</h3>
             <p class="service-journal-desc">
@@ -659,27 +521,19 @@
     </section>
 
     <!-- ======================================================================
-         4. FIRST-COLLABORATION OFFER — PRODUCTION SLATE / SPECIAL OFFER
+         4. FIRST COLLABORATIONS — INTRODUCTORY LAUNCH OFFER
          ====================================================================== -->
-    <section class="section section-alt" id="first-collaborations">
+    <section class="section section-cosmic-surface" id="first-collaborations">
       <div class="container slate-container">
-        
-        <!-- Styled Production Slate / Clapperboard Card -->
-        <div class="production-slate-card reveal-item">
-          
-          <!-- Clapperboard Chevron Sticks -->
-          <div class="clapperboard-sticks" aria-hidden="true">
-            <div class="clapperboard-hinge"></div>
-          </div>
 
-          <!-- Slate Header Telemetry Cells -->
+        <div class="production-slate-card reveal-item">
           <div class="slate-header-info">
             <div class="slate-info-cell">
-              <span class="slate-cell-label">PRODUCTION</span>
+              <span class="slate-cell-label">MISSION</span>
               <span class="slate-cell-val">FIRST COLLAB</span>
             </div>
             <div class="slate-info-cell">
-              <span class="slate-cell-label">SCENE</span>
+              <span class="slate-cell-label">FORMAT</span>
               <span class="slate-cell-val">NEW CLIENT</span>
             </div>
             <div class="slate-info-cell">
@@ -688,25 +542,19 @@
             </div>
             <div class="slate-info-cell">
               <span class="slate-cell-label">STATUS</span>
-              <span class="slate-cell-val" style="color: var(--accent);">OPEN BOOKING</span>
+              <span class="slate-cell-val status-open">OPEN BOOKING</span>
             </div>
           </div>
 
-          <!-- Slate Body Content -->
           <div class="slate-main-body">
-            <span class="slate-badge">Special Opportunity</span>
-            
+            <span class="slate-badge">Launch Opportunity</span>
             <h2 class="slate-heading">First Collaborations // Let’s Make the First One Count</h2>
             <p class="slate-tagline">“Looking for a fresh edit? Let’s make something worth watching.”</p>
-
             <p class="slate-copy">
               I am currently expanding my portfolio with active creator and small-business projects. For selected early clients, I offer an introductory collaboration rate so we can test working together and produce a great video without heavy upfront risk.
             </p>
 
-            <!-- Transparent Terms Grid (Honest, Clear & Editable) -->
             <div class="slate-terms-grid">
-              
-              <!-- Term 1: Scope & Delivery -->
               <div class="slate-term-item">
                 <span class="slate-term-header">01 // Scope &amp; Delivery</span>
                 <p class="slate-term-desc">
@@ -715,7 +563,6 @@
                 <span class="slate-term-placeholder">[TIMELINE: BY MUTUAL AGREEMENT]</span>
               </div>
 
-              <!-- Term 2: Revisions & Introductory Rate -->
               <div class="slate-term-item">
                 <span class="slate-term-header">02 // Revisions &amp; Rate</span>
                 <p class="slate-term-desc">
@@ -724,7 +571,6 @@
                 <span class="slate-term-placeholder">[RATE: INTRODUCTORY / NEGOTIABLE]</span>
               </div>
 
-              <!-- Term 3: Portfolio Permission (Optional) -->
               <div class="slate-term-item">
                 <span class="slate-term-header">03 // Portfolio Feature</span>
                 <p class="slate-term-desc">
@@ -732,64 +578,69 @@
                 </p>
                 <span class="slate-term-placeholder">[PERMISSION: 100% OPTIONAL]</span>
               </div>
-
             </div>
 
-            <!-- Slate Action Bar -->
             <div class="slate-cta-bar">
               <a href="#contact" class="btn btn-primary">
                 <span>Discuss a Project</span>
-                <span class="btn-slate-tag">[ SCENE 01 ]</span>
+                <span>→</span>
               </a>
               <span class="slate-cta-note">
                 Ready to cut? Send me a quick brief and let’s talk details.
               </span>
             </div>
-
           </div>
-
         </div>
 
       </div>
     </section>
 
     <!-- ======================================================================
-         5. ABOUT SECTION — FILM JOURNAL PERSPECTIVE
+         5. ABOUT SECTION — PORTRAIT, TOOLS & WORKFLOW
          ====================================================================== -->
     <section class="section" id="about">
       <div class="container">
-        
-        <div class="journal-header reveal-item">
-          <span class="journal-slug">Director’s Log // About</span>
-          <h2 class="journal-title">Building the Craft</h2>
+
+        <div class="section-header reveal-item">
+          <span class="section-slug">03 // About</span>
+          <h2 class="section-title">Building the Craft</h2>
         </div>
 
         <div class="about-journal-grid">
-          
-          <!-- Story Narrative -->
-          <div class="about-journal-story reveal-item">
-            <blockquote class="about-quote-block">
-              “I’m building my craft one thoughtful cut at a time.”
-            </blockquote>
 
-            <p>
-              Hi, I’m <strong>Puneeth s gowda</strong>. I’m an independent freelance video editor with a strong appreciation for the invisible rhythm of editing — the subtle timing of cuts, the emotional weight of audio tracks, and the discipline to strip away what doesn't serve the story.
-            </p>
+          <!-- Left: Portrait & Bio -->
+          <div class="about-left-column reveal-item">
+            <div class="about-portrait-card tilt-card">
+              <div class="portrait-media-wrap">
+                <img src="assets/portrait.jpg"
+                     id="heroPortraitImg"
+                     alt="Editorial portrait of video editor Puneeth s gowda"
+                     class="portrait-photo"
+                     width="480"
+                     height="600">
+                <div class="portrait-overlay-cinematic">
+                  <div class="portrait-frame-badge">
+                    <span class="frame-role-tag">EDITOR</span>
+                    <span class="frame-name-tag">Puneeth s gowda</span>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-            <p>
-              I am honest about where I am in my journey: I’m not claiming to be a 20-year veteran or an award-winning studio director. I am actively sharpening my editing skills with every cut, project, and challenge, and I bring thorough attention, timely communication, and genuine care to every piece of footage entrusted to me.
-            </p>
-
-            <p>
-              I am open and welcoming to suitable freelance projects — whether you need regular short-form reels for your social channels, help trimming creator vlogs, or an energetic event montage.
-            </p>
-
-            <div>
-              <a href="#contact" class="btn btn-secondary btn-sm">Get in Touch</a>
+            <div class="about-journal-story">
+              <blockquote class="about-quote-block">
+                “You bring the footage. Let’s find the story in it.”
+              </blockquote>
+              <p>
+                Hi, I’m <strong>Puneeth s gowda</strong> — an independent freelance video editor focused on the invisible rhythm of editing: the subtle timing of cuts, balanced audio tracks, and stripping away what doesn't serve the story.
+              </p>
+              <p>
+                I am actively sharpening my editing skills with every cut and project, bringing thorough attention, clear communication, and genuine care to every piece of footage entrusted to me.
+              </p>
             </div>
           </div>
 
-          <!-- Editorial Notebook & Software Strip -->
+          <!-- Right: Production Tools & Workflow -->
           <div class="about-journal-notebook reveal-item">
             <div class="notebook-header">
               <span class="notebook-title">Production Tools</span>
@@ -816,8 +667,8 @@
             </div>
 
             <div class="assembly-timeline">
-              <span class="notebook-title" style="margin-bottom: 0.25rem;">Collaborative Assembly Workflow</span>
-              
+              <span class="notebook-title">Collaborative Assembly Workflow</span>
+
               <div class="assembly-step">
                 <span class="assembly-step-num">01</span>
                 <div class="assembly-step-content">
@@ -842,7 +693,6 @@
                 </div>
               </div>
             </div>
-
           </div>
 
         </div>
@@ -850,32 +700,27 @@
     </section>
 
     <!-- ======================================================================
-         6. CONTACT SECTION
+         6. CONTACT SECTION — LET'S TALK
          ====================================================================== -->
-    <section class="section section-alt" id="contact">
+    <section class="section section-cosmic-surface" id="contact">
       <div class="container">
-        
-        <div class="journal-header centered reveal-item">
-          <span class="journal-slug">Call Sheet // Contact</span>
-          <!-- Heading as requested -->
-          <h2 class="journal-title">Every great video starts with a story. What’s yours?</h2>
-          <p class="journal-subtitle">
+
+        <div class="section-header centered reveal-item">
+          <span class="section-slug">04 // Let's Talk</span>
+          <h2 class="section-title">Every great video starts with a story. What’s yours?</h2>
+          <p class="section-subtitle">
             Whether you have raw footage waiting for an edit or want to plan an upcoming video, reach out and let’s discuss the details.
           </p>
         </div>
 
         <div class="contact-grid">
-          
-          <!-- Contact Details & Social Connect -->
+
           <div class="contact-story reveal-item">
             <p class="contact-lead-text">
               I reply promptly to all project inquiries. If you have a link to your footage or reference videos you like, feel free to include them.
             </p>
 
             <div class="contact-details-box">
-              
-              <!-- Email Item with Working Copy Action -->
-              <!-- EDITABLE: Update email below if needed -->
               <div class="contact-row">
                 <div class="contact-row-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -898,7 +743,6 @@
                 </div>
               </div>
 
-              <!-- Response Time Indicator -->
               <div class="contact-row">
                 <div class="contact-row-icon" aria-hidden="true">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -908,64 +752,23 @@
                 </div>
                 <div class="contact-row-meta">
                   <span class="contact-meta-label">Response Time</span>
-                  <span style="font-weight: 600; color: var(--text-pure);">Usually within 24 hours</span>
+                  <span class="response-time-val">Usually within 24 hours</span>
                 </div>
               </div>
-
             </div>
 
-            <!-- Social Links Pills -->
-            <!-- EDITABLE: Replace placeholder social links below -->
             <div>
               <span class="contact-meta-label" style="display: block; margin-bottom: 0.65rem;">Connect Online</span>
               <div class="social-pills-row">
-                <!-- YouTube -->
-                <a href="https://youtube.com/@placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill" aria-label="YouTube Channel">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                  </svg>
-                  YouTube
-                </a>
-
-                <!-- Instagram -->
-                <a href="https://instagram.com/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill" aria-label="Instagram Profile">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                  </svg>
-                  Instagram
-                </a>
-
-                <!-- GitHub -->
-                <a href="https://github.com/Puneeth-002" target="_blank" rel="noopener noreferrer" class="social-film-pill" aria-label="GitHub Profile">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                  </svg>
-                  GitHub
-                </a>
-
-                <!-- LinkedIn -->
-                <a href="https://linkedin.com/in/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill" aria-label="LinkedIn Profile">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                  </svg>
-                  LinkedIn
-                </a>
-
-                <!-- X / Twitter -->
-                <a href="https://x.com/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill" aria-label="X Profile">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                  </svg>
-                  X (Twitter)
-                </a>
+                <a href="https://youtube.com/@placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill">YouTube</a>
+                <a href="https://instagram.com/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill">Instagram</a>
+                <a href="https://github.com/Puneeth-002" target="_blank" rel="noopener noreferrer" class="social-film-pill">GitHub</a>
+                <a href="https://linkedin.com/in/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill">LinkedIn</a>
+                <a href="https://x.com/placeholder" target="_blank" rel="noopener noreferrer" class="social-film-pill">X (Twitter)</a>
               </div>
             </div>
-
           </div>
 
-          <!-- Interactive Contact Form Slate -->
           <div class="contact-form-slate reveal-item">
             <form id="contactForm" class="contact-form">
               <div id="formAlert" class="form-alert" role="status" aria-live="polite"></div>
@@ -997,11 +800,7 @@
               </div>
 
               <button type="submit" class="btn btn-primary" style="width: 100%;">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <line x1="22" y1="2" x2="11" y2="13"></line>
-                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                </svg>
-                Send Project Brief
+                Send Project Brief →
               </button>
             </form>
           </div>
@@ -1018,13 +817,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <div class="brand-slate">
-            <div class="brand-reel-icon" aria-hidden="true"></div>
-            <div class="brand-details">
-              <span class="brand-name">Puneeth s gowda</span>
-              <span class="brand-role-meta">Video Editor</span>
-            </div>
-          </div>
+          <span class="brand-wordmark">PUNEETH</span>
           <p>
             Independent video editor crafting focused, intentional edits for creators, brands, and storytellers.
           </p>
@@ -1033,7 +826,7 @@
         <div>
           <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links">
-            <li><a href="#hero">Hero / Top</a></li>
+            <li><a href="#hero">Top</a></li>
             <li><a href="#selected-work">Selected Work</a></li>
             <li><a href="#what-i-edit">What I Edit</a></li>
             <li><a href="#first-collaborations">First Collaborations</a></li>
@@ -1055,10 +848,9 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 Puneeth s gowda. All rights reserved.</p>
-        <p>Built for <a href="https://github.com/Puneeth-002/project1" target="_blank" rel="noopener noreferrer">Puneeth-002/project1</a> • GitHub Pages Ready</p>
+        <p>Built for <a href="https://github.com/Puneeth-002/Puneeth-002" target="_blank" rel="noopener noreferrer">Puneeth-002</a></p>
         <a href="#hero" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top">
-          <span>BACK TO SCENE 01</span>
-          <span class="back-to-top-indicator" aria-hidden="true">▲</span>
+          <span>BACK TO TOP ▲</span>
         </a>
       </div>
     </div>
@@ -1082,25 +874,18 @@
         </button>
       </div>
 
-      <div class="modal-player-container" id="modalPlayerContainer">
-        <!-- Injected dynamically by main.js -->
-      </div>
+      <div class="modal-player-container" id="modalPlayerContainer"></div>
 
       <div class="modal-footer">
-        <p id="modalVideoNotes" style="color: var(--text-warm);">Editing focus: Cut timing, pacing, and sound balance.</p>
+        <p id="modalVideoNotes">Editing focus: Cut timing, pacing, and sound balance.</p>
         <span class="modal-helper-tip">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="16" x2="12" y2="12"></line>
-            <line x1="12" y1="8" x2="12.01" y2="8"></line>
-          </svg>
-          Tip for Puneeth: Replace with your YouTube embed or MP4 URL in <code>index.html</code>.
+          Tip for Puneeth: Replace <code>data-video-url</code> with your YouTube embed or MP4 URL in <code>index.html</code>.
         </span>
       </div>
     </div>
   </div>
 
-  <script src="js/swarm.js"></script>
+  <script src="js/particle-rocket.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
